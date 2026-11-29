@@ -87,13 +87,13 @@ role = "[Role]"
 summary = "[One-line bio]"
 photo = ""
 
-# --- PREVIEW ONLY: example collaborators (fake names, AI-generated faces) ---
+# --- Collaborators. Sara and Tomás are PREVIEW-ONLY fakes (AI-generated faces) ---
 [[extra.wider]]
-name = "Lukas"
-initials = "LU"
-role = "Spatial Data Scientist"
-summary = "Builds geospatial pipelines and spatial models. Brought in for GIS-heavy climbs."
-photo = "/images/team/example-lukas.jpg"
+name = "Zak"
+initials = "ZA"
+role = "Subsurface & Spatial Modelling"
+summary = "Over a decade in geoscience: ore bodies, groundwater, and surface change mapped from satellite imagery. Delves under the mountain and maps where dragons may lie."
+photo = "/images/team/zak.jpg"
 show = true
 
 [[extra.wider]]
