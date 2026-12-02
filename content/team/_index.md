@@ -18,7 +18,7 @@ intro = "On a serious climb, everyone is tied to the same rope. Each of us bring
 [[extra.core]]
 name = "Giulio"
 initials = "GI"
-role = "CEO & Lead Data Scientist"   # specialty to confirm with Giulio
+role = "CEO & Lead Data Scientist"
 credentials = "PhD, Mathematics"
 summary = "PhD in Mathematics and 15+ years across data science, AI and statistics. Chooses the mountains worth climbing."
 bio = "Giulio has a PhD in Mathematics and more than fifteen years of experience across data science, AI, statistics and innovation management. He has taught data science as a Senior Lecturer at the University of Canterbury in New Zealand, led a team building an AI-integrated data discovery platform, and today works on SDMX-based data systems for official statistics. He founded Baffelan to take data science where it can do the most good. As CEO, he chooses the mountains worth climbing and makes sure the right people are on the rope."
@@ -86,4 +86,29 @@ initials = "WI"
 role = "[Role]"
 summary = "[One-line bio]"
 photo = ""
+
+# --- Collaborators. Sara and Tomás are PREVIEW-ONLY fakes (AI-generated faces) ---
+[[extra.wider]]
+name = "Zak"
+initials = "ZA"
+role = "Subsurface & Spatial Modelling"
+summary = "Over a decade in geoscience: ore bodies, groundwater, and surface change mapped from satellite imagery. Delves under the mountain and maps where dragons may lie."
+photo = "/images/team/zak.jpg"
+show = true
+
+[[extra.wider]]
+name = "Sara"
+initials = "SA"
+role = "Survey Statistician"
+summary = "Designs samples and weights for official surveys. On the rope for statistics projects."
+photo = "/images/team/example-sara.jpg"
+show = true
+
+[[extra.wider]]
+name = "Tomás"
+initials = "TO"
+role = "Data Engineer"
+summary = "Tames streaming data and fragile pipelines so the analysis stays right."
+photo = "/images/team/example-tomas.jpg"
+show = true
 +++
