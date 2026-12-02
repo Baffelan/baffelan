@@ -95,7 +95,6 @@ title = "Data engineering for wild data"
 text = "Messy sources, fragile pipelines, streams that never stop. We build the foundations the analysis stands on, so the answer is still right next quarter."
 tags = ["Pipelines", "Streaming data", "Data quality"]
 
-# DRAFT copy for Training: to be confirmed by the team
 [[extra.services]]
 title = "Training"
 text = "Once the route is open, we teach your team to climb it on their own. Hands-on courses and coaching in data science, statistics, SDMX and responsible AI, built around your own data and tools."
@@ -130,7 +129,6 @@ text = "Findings you can defend, tools you can run, and an honest account of wha
 [[extra.camps]]
 label = "Camp 05 · The descent"
 title = "Document the route"
-# DRAFT copy for Camp 05: to be confirmed by the team
 text = "Clear documentation written for the people who will run and maintain what we built: how it works, how to update it, its known limits, and where the code and data live. Versioned and kept next to the code."
 
 [[extra.camps]]
