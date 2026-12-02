@@ -6,17 +6,12 @@
 {% set team = get_section(path="team/_index.md") %}
 
 <!-- HERO -->
-<section class="hero dark">
-  {{ m::contours() }}
+<section id="top" class="hero dark">
   <div class="wrap hero-inner">
     <div class="hero-copy">
       <p class="label label-accent">{{ x.hero_kicker }}</p>
       <h1>{{ x.hero_title }}</h1>
       <p class="lead">{{ x.hero_text }}</p>
-      <div class="actions">
-        <a class="btn btn-accent btn-lg" href="#contact">Start your climb</a>
-        <a class="btn btn-ghost btn-lg" href="#approach">See how we work</a>
-      </div>
     </div>
     <figure class="hero-figure">
       <img src="/images/baffelan.png" alt="The Baffelan peak in autumn, larches below the limestone summit" width="904" height="508">
@@ -25,7 +20,7 @@
   </div>
 </section>
 
-<!-- PRINCIPLES -->
+<!-- FEATURE ROW (part of the first screen, with the hero) -->
 <section class="pillars">
   <div class="wrap grid grid-4">
     {% for p in x.pillars %}
@@ -36,27 +31,9 @@
     </div>
     {% endfor %}
   </div>
-</section>
-
-<!-- ETHICS -->
-<section id="ethics" class="section sand">
-  <div class="wrap">
-    <div class="section-head">
-      <div>
-        <p class="label label-warm">Ethics &amp; values</p>
-        <h2>{{ x.ethics_title }}</h2>
-      </div>
-      <p class="section-aside">{{ x.ethics_text }}</p>
-    </div>
-    <div class="grid grid-4">
-      {% for e in x.ethics %}
-      <article class="card ethic">
-        <div class="mono num">{% if loop.index < 10 %}0{% endif %}{{ loop.index }}</div>
-        <h3>{{ e.title }}</h3>
-        <p>{{ e.text }}</p>
-      </article>
-      {% endfor %}
-    </div>
+  <div class="wrap actions pillars-actions">
+    <a class="btn btn-outline btn-lg" href="#approach">Our approach</a>
+    <a class="btn btn-dark btn-lg" href="#contact">Contact us</a>
   </div>
 </section>
 
@@ -65,7 +42,7 @@
   <div class="wrap">
     <div class="section-head">
       <div>
-        <p class="label label-warm">What we guide you through</p>
+        <p class="label label-warm">Services</p>
         <h2>{{ x.services_title }}</h2>
       </div>
       <p class="section-aside">{{ x.services_text }}</p>
@@ -93,15 +70,15 @@
       </div>
       <p class="section-aside">{{ x.approach_text }}</p>
     </div>
-    <svg class="profile" viewBox="0 0 1200 230" role="img" aria-label="Elevation profile of the five stages, rising to the summit at stage four and descending at stage five">
-      <path class="profile-fill" d="M0 228 L60 212 L140 200 L230 196 L330 150 L420 162 L520 118 L600 108 L700 122 L800 64 L870 74 L960 18 L1020 34 L1090 86 L1160 120 L1200 132 L1200 230 L0 230 Z"/>
-      <path class="profile-line" d="M0 228 L60 212 L140 200 L230 196 L330 150 L420 162 L520 118 L600 108 L700 122 L800 64 L870 74 L960 18 L1020 34 L1090 86 L1160 120 L1200 132"/>
+    <svg class="profile" viewBox="0 0 1200 230" role="img" aria-label="Elevation profile of the six stages: rising to the summit at stage four, descending at stage five, and a smaller practice climb at stage six">
+      <path class="profile-fill" d="M0 228 L20 200 L90 206 L160 182 L225 150 L300 160 L370 126 L431 108 L500 118 L570 66 L600 74 L636 18 L690 40 L760 86 L841 110 L900 134 L960 150 L1000 144 L1046 128 L1100 142 L1150 162 L1200 176 L1200 230 L0 230 Z"/>
+      <path class="profile-line" d="M0 228 L20 200 L90 206 L160 182 L225 150 L300 160 L370 126 L431 108 L500 118 L570 66 L600 74 L636 18 L690 40 L760 86 L841 110 L900 134 L960 150 L1000 144 L1046 128 L1100 142 L1150 162 L1200 176"/>
       <g class="profile-camps">
-        <circle cx="120" cy="203" r="8"/><circle cx="360" cy="154" r="8"/><circle cx="600" cy="108" r="8"/><circle cx="960" cy="18" r="10"/><circle cx="1140" cy="110" r="8"/>
+        <circle cx="20" cy="200" r="8"/><circle cx="225" cy="150" r="8"/><circle cx="431" cy="108" r="8"/><circle cx="636" cy="18" r="10"/><circle cx="841" cy="110" r="8"/><circle cx="1046" cy="128" r="8"/>
       </g>
-      <circle class="profile-summit" cx="960" cy="18" r="4"/>
+      <circle class="profile-summit" cx="636" cy="18" r="4"/>
     </svg>
-    <ol class="camps grid grid-5">
+    <ol class="camps grid grid-6">
       {% for c in x.camps %}
       <li class="camp">
         <p class="label label-accent">{{ c.label }}</p>
@@ -113,12 +90,34 @@
   </div>
 </section>
 
-<!-- TEAM PREVIEW -->
-<section class="section">
+<!-- ETHICS -->
+<section id="ethics" class="section sand">
   <div class="wrap">
     <div class="section-head">
       <div>
-        <p class="label label-warm">The rope team</p>
+        <p class="label label-warm">Ethics</p>
+        <h2>{{ x.ethics_title }}</h2>
+      </div>
+      <p class="section-aside">{{ x.ethics_text }}</p>
+    </div>
+    <div class="grid grid-4">
+      {% for e in x.ethics %}
+      <article class="card ethic">
+        <div class="mono num">{% if loop.index < 10 %}0{% endif %}{{ loop.index }}</div>
+        <h3>{{ e.title }}</h3>
+        <p>{{ e.text }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- TEAM PREVIEW -->
+<section id="team" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="label label-warm">Team</p>
         <h2>{{ x.team_title }}</h2>
       </div>
       <a class="btn btn-outline" href="/team/">Meet the whole team {{ m::icon(name="arrow") }}</a>
@@ -179,7 +178,7 @@
   <div class="wrap">
     <div class="contact">
       <div class="contact-copy">
-        <p class="label label-accent">Contact</p>
+        <p class="label label-accent">Contact us</p>
         <h2>{{ x.contact_title }}</h2>
         <p class="lead">{{ x.contact_text }} We reply within {{ config.extra.reply_time }}.</p>
         <p>Prefer email? <a href="mailto:{{ config.extra.email }}">{{ config.extra.email }}</a></p>
@@ -225,7 +224,7 @@
           <textarea id="cf-msg" name="message" rows="6" required></textarea>
         </div>
         <div class="form-foot">
-          <p class="fineprint">We only use your details to reply to your message.</p>
+          <p class="fineprint">We only use your details to reply to your message. <a href="/privacy/">Privacy policy</a></p>
           <button class="btn btn-dark btn-lg" type="submit">Send message</button>
         </div>
       </form>

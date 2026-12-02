@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %}{{ section.title }} — Baffelan{% endblock title %}
+{% block description %}{{ section.description }}{% endblock description %}
+
+{% block content %}
+<section class="page-hero dark">
+  <div class="wrap">
+    <p class="label label-accent">{{ section.extra.kicker }}</p>
+    <h1>{{ section.extra.heading }}</h1>
+    <p class="lead">{{ section.extra.intro }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="prose">
+      {{ section.content | safe }}
+    </div>
+  </div>
+</section>
+{% endblock content %}

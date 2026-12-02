@@ -37,9 +37,9 @@
       {{ m::wordmark() }}
       <nav class="nav" aria-label="Main">
         {% for item in config.extra.nav %}
-        <a href="{{ item.url }}">{{ item.name }}</a>
+        <a href="{{ item.url }}" data-section="{{ item.url | split(pat="#") | last }}">{{ item.name }}</a>
         {% endfor %}
-        <a class="btn btn-accent btn-sm" href="/#contact">Start your climb</a>
+        <a class="btn btn-accent btn-sm" href="/#contact" data-section="contact">Contact us</a>
       </nav>
       <details class="menu">
         <summary aria-label="Open menu">
@@ -49,7 +49,7 @@
           {% for item in config.extra.nav %}
           <a href="{{ item.url }}">{{ item.name }}</a>
           {% endfor %}
-          <a class="btn btn-accent" href="/#contact">Start your climb</a>
+          <a class="btn btn-accent" href="/#contact">Contact us</a>
         </div>
       </details>
     </div>
@@ -70,6 +70,7 @@
           <div>
             <h2 class="label label-accent">Explore</h2>
             {% for item in config.extra.nav %}<a href="{{ item.url }}">{{ item.name }}</a>{% endfor %}
+            <a href="/#contact">Contact us</a>
           </div>
           <div>
             <h2 class="label label-accent">Contact</h2>
@@ -83,6 +84,7 @@
             <span>Registry code {{ config.extra.company_registry_code }}</span>
             {% if config.extra.company_vat %}<span>VAT {{ config.extra.company_vat }}</span>{% endif %}
             <span>{{ config.extra.company_address }}</span>
+            <a href="/privacy/">Privacy policy</a>
           </div>
         </div>
       </div>
@@ -92,5 +94,35 @@
       </div>
     </div>
   </footer>
+
+  <script>
+  // Highlight the menu item of the section currently on screen.
+  (function () {
+    var links = document.querySelectorAll('.nav a[data-section]');
+    if (!links.length) return;
+    function setActive(id) {
+      links.forEach(function (a) {
+        var on = a.getAttribute('data-section') === id;
+        a.classList.toggle('is-active', on);
+        if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+      });
+    }
+    if (location.pathname.indexOf('/team') === 0) { setActive('team'); return; }
+    var sections = [];
+    links.forEach(function (a) {
+      var el = document.getElementById(a.getAttribute('data-section'));
+      if (el) sections.push(el);
+    });
+    if (!sections.length || !('IntersectionObserver' in window)) return;
+    var visible = {};
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { visible[e.target.id] = e.isIntersecting; });
+      var current = null;
+      sections.forEach(function (el) { if (visible[el.id]) current = current || el.id; });
+      setActive(current);
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    sections.forEach(function (el) { io.observe(el); });
+  })();
+  </script>
 </body>
 </html>

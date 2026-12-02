@@ -1,7 +1,7 @@
 # The URL the site will be built for
 base_url = "https://www.baffelan.com"
 title = "Baffelan — Data Climbing"
-description = "Baffelan is a boutique data science consultancy: AI integration, official statistics and SDMX, spatial data modelling, data engineering, human-centred design and impact evaluation."
+description = "Baffelan is a boutique data science consultancy: AI integration, official statistics and SDMX, spatial data modelling, data engineering, impact evaluation and training. Ethical and GDPR-compliant by design."
 
 # The redesign ships its own templates (templates/) and stylesheet
 # (static/css/site.css), so the old "no-style-please" theme is no longer used.
@@ -17,17 +17,19 @@ highlight_code = false
 [extra]
 author = "Baffelan OÜ"
 
-# Main navigation. `url` is relative to the site root.
+# Main navigation, in the order the sections appear on the homepage.
+# Each label matches the eyebrow of the section it points to.
+# "Contact us" is added after these as the highlighted button.
 nav = [
+    { name = "Services", url = "/#services" },
     { name = "Our approach", url = "/#approach" },
     { name = "Ethics", url = "/#ethics" },
-    { name = "Services", url = "/#services" },
+    { name = "Team", url = "/#team" },
     # { name = "Work", url = "/#work" },   # re-enable with show_cases/show_clients
-    { name = "Team", url = "/team/" },
 ]
 
 # Contact
-email = "me@gvdallariva.net"
+email = "info@baffelan.com"
 linkedin = ""          # e.g. "https://www.linkedin.com/company/baffelan" — hidden while empty
 github = "https://github.com/Baffelan"
 reply_time = "2 working days"

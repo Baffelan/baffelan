@@ -4,7 +4,7 @@ template = "team.html"
 description = "The people on the rope with you: Baffelan's team of data scientists, statisticians and researchers."
 
 [extra]
-kicker = "The rope team"
+kicker = "Team"
 heading = "The people on the rope with you."
 intro = "On a serious climb, everyone is tied to the same rope. Each of us brings a different skill, and each of us is responsible for getting you to the top and back down safely."
 
@@ -18,7 +18,7 @@ intro = "On a serious climb, everyone is tied to the same rope. Each of us bring
 [[extra.core]]
 name = "Giulio"
 initials = "GI"
-role = "Founder & CEO"
+role = "CEO & Lead Data Scientist"   # specialty to confirm with Giulio
 credentials = "PhD, Mathematics"
 summary = "PhD in Mathematics and 15+ years across data science, AI and statistics. Chooses the mountains worth climbing."
 bio = "Giulio has a PhD in Mathematics and more than fifteen years of experience across data science, AI, statistics and innovation management. He has taught data science as a Senior Lecturer at the University of Canterbury in New Zealand, led a team building an AI-integrated data discovery platform, and today works on SDMX-based data systems for official statistics. He founded Baffelan to take data science where it can do the most good. As CEO, he chooses the mountains worth climbing and makes sure the right people are on the rope."

@@ -7,12 +7,12 @@ template = "index.html"
 # ---------------------------------------------------------------------------
 
 [extra]
-hero_kicker = "Data science consultancy · Official statistics · AI"
+hero_kicker = "Consultants in data science, official statistics and AI"
 hero_title = "Experienced guides for your data journey."
-hero_text = "Baffelan is a boutique data science consultancy. We take on the wicked problems: bringing AI into statistical pipelines the right way, making official data interoperable, modelling the world in space, and taming data nobody else wants to touch. We stay with you from the brief to the summit, and safely back down."
+hero_text = "Baffelan is a boutique data science consultancy. We take on the wicked problems: bringing AI into statistical pipelines the right way, making official data interoperable, modelling the world in space, and taming data nobody else wants to touch. We stay with you from the brief to the summit, and safely back down. Once the route is open, we can train you to climb it on your own."
 hero_caption = "Baffelan, Piccole Dolomiti — the peak we are named after"
 
-services_title = "Six routes, one standard: it has to hold up."
+services_title = "What we guide you through"
 services_text = "Most projects need more than one of these. We bring the right mix of specialists onto the rope for each climb."
 
 approach_title = "Every data project is a mountain. Here is how we climb it."
@@ -60,7 +60,7 @@ text = "We commit to ethical approaches, community engagement, responsible solut
 # --- Ethics: how values shape the tools we build --------------------------
 [[extra.ethics]]
 title = "Values first, technology second"
-text = "We start by mapping your organisation's ethical commitments, regulations and community obligations, and turn them into concrete requirements for the system. If a tool can't meet them, we don't build it that way."
+text = "We start by mapping your organisation's ethical commitments and legal obligations, and turn them into concrete requirements for the system. If a tool can't meet them, we don't build it that way."
 
 [[extra.ethics]]
 title = "People stay accountable"
@@ -72,7 +72,7 @@ text = "Documented data sources, model choices and known limitations. You and yo
 
 [[extra.ethics]]
 title = "Your data stays yours"
-text = "Privacy and data protection are built in from the first sketch. We respect data sovereignty and keep sensitive data where it belongs, never feeding it to third-party services without your consent."
+text = "Privacy and data protection are built in from the first sketch. We respect data sovereignty and keep sensitive data where it belongs, never feeding it to third-party services without your consent. Everything we build is designed to be GDPR-compliant."
 
 # --- Services (order = order on the page and in the contact form) ----------
 [[extra.services]]
@@ -95,21 +95,22 @@ title = "Data engineering for wild data"
 text = "Messy sources, fragile pipelines, streams that never stop. We build the foundations the analysis stands on, so the answer is still right next quarter."
 tags = ["Pipelines", "Streaming data", "Data quality"]
 
+# DRAFT copy for Training: to be confirmed by the team
 [[extra.services]]
-title = "Human-centred design & adoption"
-text = "The maths can be pristine and still nobody uses the tool. We research with the people who will use what we build, at every stage, so it gets used long after handover."
-tags = ["User research", "Digital adoption", "Training & handover"]
+title = "Training"
+text = "Once the route is open, we teach your team to climb it on their own. Hands-on courses and coaching in data science, statistics, SDMX and responsible AI, built around your own data and tools."
+tags = ["Hands-on courses", "Coaching & mentoring", "Your data, your tools"]
 
 [[extra.services]]
 title = "Impact evaluation & causal inference"
 text = "Did the programme, policy or product change actually cause the result? We design evaluations and causal models that answer that question and survive scrutiny."
 tags = ["Experiment design", "Quasi-experimental methods", "Heterogeneous effects"]
 
-# --- The route: five camps -------------------------------------------------
+# --- The route: six camps -------------------------------------------------
 [[extra.camps]]
 label = "Camp 01 · Base camp"
 title = "Understand the question"
-text = "Your question, your constraints, and the people who will use the result. First we ask: who are we climbing for?"
+text = "Your question, your constraints, and the people who will use the result. First we ask: who are we climbing for, and which mountain do they want to climb?"
 
 [[extra.camps]]
 label = "Camp 02 · Route planning"
@@ -119,7 +120,7 @@ text = "We audit the data and choose the methods and success criteria before any
 [[extra.camps]]
 label = "Camp 03 · The ascent"
 title = "Build and test"
-text = "Pipelines, models and analyses, built in short stages and checked with you at every one."
+text = "Pipelines, models and analyses, built in short stages and checked with you at every one. We don't leave you at the parking lot."
 
 [[extra.camps]]
 label = "Camp 04 · The summit"
@@ -128,8 +129,14 @@ text = "Findings you can defend, tools you can run, and an honest account of wha
 
 [[extra.camps]]
 label = "Camp 05 · The descent"
-title = "Hand over, properly"
-text = "Documentation, training and adoption support. We don't leave you at the parking lot."
+title = "Document the route"
+# DRAFT copy for Camp 05: to be confirmed by the team
+text = "Clear documentation written for the people who will run and maintain what we built: how it works, how to update it, its known limits, and where the code and data live. Versioned and kept next to the code."
+
+[[extra.camps]]
+label = "Camp 06 · The climbing course"
+title = "Climb it on your own"
+text = "If needed, we provide a climbing course so you can reach the top of the mountain on your own next time."
 
 # --- Case studies: replace the [placeholders] before going live ------------
 [[extra.cases]]
