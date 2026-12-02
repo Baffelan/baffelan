@@ -1,7 +1,7 @@
 # The URL the site will be built for
 base_url = "https://www.baffelan.com"
 title = "Baffelan — Data Climbing"
-description = "Baffelan is a boutique data science consultancy: AI integration, official statistics and SDMX, spatial data modelling, data engineering, impact evaluation and training. Ethical and GDPR-compliant by design."
+description = "Baffelan is a boutique data science consultancy: AI integration, official statistics and SDMX, spatial data modelling, data engineering, impact evaluation and training. Ethical, GDPR-compliant and EU AI Act-ready by design."
 
 # The redesign ships its own templates (templates/) and stylesheet
 # (static/css/site.css), so the old "no-style-please" theme is no longer used.

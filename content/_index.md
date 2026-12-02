@@ -72,7 +72,7 @@ text = "Documented data sources, model choices and known limitations. You and yo
 
 [[extra.ethics]]
 title = "Your data stays yours"
-text = "Privacy and data protection are built in from the first sketch. We respect data sovereignty and keep sensitive data where it belongs, never feeding it to third-party services without your consent. Everything we build is designed to be GDPR-compliant."
+text = "Privacy and data protection are built in from the first sketch. We respect data sovereignty and keep sensitive data where it belongs, never feeding it to third-party services without your consent. Everything we build is designed to be GDPR-compliant, and AI systems are built to meet the requirements of the EU AI Act."
 
 # --- Services (order = order on the page and in the contact form) ----------
 [[extra.services]]
