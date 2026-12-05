@@ -330,10 +330,62 @@ p { margin: 0; }
 .prose li { margin-bottom: 6px; }
 .fineprint a { color: inherit; }
 
+/* ---------- Readability pass: larger text, hero fills the first screen ---------- */
+body { font-size: 18px; }
+.label { font-size: 14px; }
+.label-blue { font-size: 13px; }
+.lead { font-size: 21px; }
+.nav { font-size: 16px; }
+.btn-sm { font-size: 16px; }
+.btn-lg { font-size: 17px; }
+
+/* Hero fills the screen, minus a strip where the feature row's icons and titles peek in */
+.hero { min-height: calc(100vh - 88px - 120px); min-height: calc(100svh - 88px - 120px); display: flex; align-items: center; }
+.hero > .wrap { width: 100%; }
+.hero-inner { padding-top: 56px; padding-bottom: 56px; gap: 72px; }
+.hero-copy { flex-basis: 640px; gap: 26px; }
+.hero h1 { font-size: 66px; }
+.hero .lead { max-width: 620px; }
+.hero-figure img { height: clamp(360px, 52vh, 540px); }
+.hero-figure figcaption { font-size: 13px; }
+
+.section-head h2 { font-size: 52px; }
+.section-aside { font-size: 19px; max-width: 460px; }
+.pillars { padding: 56px 0 72px; }
+.pillar h3 { font-size: 25px; }
+.pillar p { font-size: 18px; }
+.service h3 { font-size: 30px; }
+.service .num, .ethic .num { font-size: 14px; }
+.tags li { font-size: 14px; }
+.ethic h3 { font-size: 25px; }
+.ethic p { font-size: 17px; }
+.camp .label { font-size: 13px; }
+.camp h3 { font-size: 22px; }
+.camp p:not(.label) { font-size: 16px; }
+.person-card h3 { font-size: 28px; }
+.person-card p { font-size: 17px; }
+.portrait-xs { width: 120px; height: 150px; flex-basis: 120px; }
+.collab { padding: 20px; gap: 22px; }
+.collab h3 { font-size: 23px; }
+.collab p { font-size: 16px; }
+.mini p { font-size: 16px; }
+.profile-body .label { font-size: 13px; }
+.bio { font-size: 19px; }
+.case p:not(.label) { font-size: 17px; }
+.contact-copy h2, .cta h2 { font-size: 52px; }
+.company { font-size: 16px; }
+.company .label, .footer-cols .label, .clients > .label { font-size: 13px; }
+.field label { font-size: 15px; }
+.fineprint { font-size: 14px; }
+.footer-brand p, .footer-cols { font-size: 16px; }
+.footer-bottom { font-size: 14px; }
+.prose { font-size: 18px; }
+
 @media (max-width: 1280px) {
   :root { --gutter: 64px; --section: 104px; }
   .hero-copy { flex-basis: 520px; }
-  .hero h1 { font-size: 50px; }
+  .hero h1 { font-size: 56px; }
+  .hero-copy { flex-basis: 540px; }
   .contact, .cta { padding: 56px; }
   .contact-copy { flex-basis: 380px; }
 }
@@ -342,6 +394,7 @@ p { margin: 0; }
   :root { --gutter: 40px; --section: 88px; }
   .nav { display: none; }
   .menu { display: block; }
+  .hero { min-height: 0; display: block; }
   .hero-inner { flex-direction: column; gap: 48px; padding-top: 72px; padding-bottom: 72px; }
   .hero-copy { flex-basis: auto; padding-top: 0; }
   .hero-figure { width: 100%; }
@@ -359,7 +412,9 @@ p { margin: 0; }
 
 @media (max-width: 760px) {
   :root { --gutter: 16px; --section: 72px; }
-  body { font-size: 16px; }
+  body { font-size: 17px; }
+  .lead { font-size: 18px; }
+  .section-head h2, .contact-copy h2, .cta h2 { font-size: 34px; }
   .header-inner { height: 72px; }
   .wordmark { font-size: 19px; }
   .hero h1 { font-size: 40px; }
