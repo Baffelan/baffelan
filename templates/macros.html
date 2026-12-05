@@ -21,7 +21,7 @@
 {% macro portrait(person, class="portrait") %}
 <div class="{{ class }}">
   {% if person.photo %}
-  <img src="{{ person.photo }}" alt="Portrait of {{ person.name }}" loading="lazy">
+  <img src="{{ person.photo }}" alt="Portrait of {{ person.name }}" loading="lazy"{% if person.photo_position %} style="object-position: {{ person.photo_position }}"{% endif %}>
   {% else %}
   <span class="initials" aria-hidden="true">{{ person.initials }}</span>
   {% endif %}
