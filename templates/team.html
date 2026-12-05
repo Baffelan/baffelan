@@ -45,7 +45,7 @@
         <h2>Guides we bring in for the right climb.</h2>
       </div>
     </div>
-    <div class="grid grid-3">
+    <div class="grid {% if wider | length == 2 or wider | length == 4 %}grid-2{% else %}grid-3{% endif %}">
       {% for p in wider %}
       <article class="card collab">
         {{ m::portrait(person=p, class="portrait portrait-xs") }}
@@ -68,7 +68,7 @@
         <h2>Start your data journey.</h2>
         <p class="lead">Tell us where you want to go. We'll tell you honestly whether there's a route, and how we'd climb it.</p>
       </div>
-      <a class="btn btn-accent btn-lg" href="/#contact">Get in touch</a>
+      <a class="btn btn-accent btn-lg" href="/#contact">Contact us</a>
     </div>
   </div>
 </section>

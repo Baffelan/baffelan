@@ -97,6 +97,14 @@ photo = "/images/team/zak.jpg"
 show = true
 
 [[extra.wider]]
+name = "Samantha"
+initials = "SA"
+role = "Earth Observation & Data Governance"
+summary = "Reads coasts and forests from satellite imagery, and has wrangled spatial data from the Netherlands to the Pacific. Surveys the mountain from orbit and keeps our route maps in check."
+photo = "/images/team/samantha.jpg"
+show = true
+
+[[extra.wider]]
 name = "Sara"
 initials = "SA"
 role = "Survey Statistician"

@@ -136,7 +136,7 @@
     {% set wider = team.extra.wider | filter(attribute="show", value=true) %}
     {% if wider | length > 0 %}
     <p class="label team-group team-group-2">Collaborators · guides we bring in for the right climb</p>
-    <div class="grid {% if wider | length > 3 %}grid-4{% else %}grid-3{% endif %}">
+    <div class="grid {% if wider | length == 2 or wider | length == 4 %}grid-2{% else %}grid-3{% endif %}">
       {% for p in wider %}
       <article class="card collab">
         {{ m::portrait(person=p, class="portrait portrait-xs") }}
